@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:08:23Z",
+  "updatedAt": "2026-12-18T10:45:59Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -265,6 +265,54 @@
     }
   ],
   "products": [
+    {
+      "id": "p_ty_1275836078",
+      "slug": "espressolab-tutacakli-beyaz-termos-500-ml-paslanmaz-celik-no",
+      "brand": "Espressolab",
+      "name": "Tutacaklı Beyaz Termos 500 Ml Paslanmaz Çelik No:36",
+      "category": "teknoloji",
+      "glyph": "🎧",
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/600/600/ty2066/prod/QC_PREP/20261217/09/2f25f484-df88-3d67-a92f-e31e75fb0556/1_org_zoom.jpg"
+      ],
+      "score": 90,
+      "verdict": "buy",
+      "shortDescription": "",
+      "editorialSummary": "",
+      "positives": [],
+      "negatives": [],
+      "quickFacts": [],
+      "attributeGroups": [
+        {
+          "title": "Ürün Bilgisi",
+          "icon": "🎧",
+          "initiallyExpanded": true,
+          "attributes": [
+            {
+              "label": "Marka",
+              "value": "Espressolab"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "espressolab"
+      ],
+      "offers": [
+        {
+          "marketplace": "trendyol",
+          "seller": "Trendyol",
+          "price": 999.99,
+          "storeUrl": "https://www.trendyol.com/pd/espressolab/tutacakli-beyaz-termos-500-ml-paslanmaz-celik-no-36-p-1275836078",
+          "stock": "inStock",
+          "updatedAt": "2026-12-18T10:45:11Z",
+          "shipping": 0,
+          "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y"
+        }
+      ],
+      "createdAt": "2026-12-18T10:45:11Z",
+      "updatedAt": "2026-12-18T10:45:11Z"
+    },
     {
       "id": "p_ty_1224651483",
       "slug": "janva-7-parca-egitici-renkli-ahsap-orta-boy-tangram-akil-zek",
