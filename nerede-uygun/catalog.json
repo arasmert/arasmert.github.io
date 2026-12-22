@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T05:08:09Z",
+  "updatedAt": "2026-12-22T06:41:17Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -133,7 +133,6 @@
         "p_ty_945448548",
         "p_ty_945462040",
         "p_ty_1139403146",
-        "p_ty_927136439",
         "p_ty_836379368"
       ]
     },
@@ -8172,84 +8171,6 @@
           "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
           "stock": "inStock",
           "sellerRating": 4.1,
-          "updatedAt": "2026-08-16T00:00:00Z",
-          "shipping": 0
-        }
-      ]
-    },
-    {
-      "id": "p_ty_927136439",
-      "slug": "moen-sarjli-turbo-masa-fani",
-      "brand": "MOEN",
-      "name": "Şarjlı Turbo Masa Fanı",
-      "category": "ev-yasam",
-      "glyph": "🌬️",
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/600/600/ty1674/prod/QC/20250510/14/78605c49-3c11-35b1-94d9-0944a48ad087/1_org_zoom.jpg"
-      ],
-      "score": 92,
-      "verdict": "buy",
-      "shortDescription": "",
-      "editorialSummary": "",
-      "positives": [],
-      "negatives": [],
-      "quickFacts": [
-        {
-          "icon": "🏷️",
-          "label": "Tür",
-          "value": "Masa fanı"
-        },
-        {
-          "icon": "⭐",
-          "label": "Mağaza puanı",
-          "value": "4.2 (1452)"
-        }
-      ],
-      "attributeGroups": [
-        {
-          "title": "Ürün Bilgisi",
-          "icon": "🌬️",
-          "initiallyExpanded": true,
-          "attributes": [
-            {
-              "label": "Marka",
-              "value": "MOEN"
-            },
-            {
-              "label": "Ürün tipi",
-              "value": "Masa fanı",
-              "emphasized": true
-            },
-            {
-              "label": "Öne çıkan",
-              "value": "Şarjlı · duvara monte edilebilir · 5 kademe",
-              "sentiment": "good"
-            },
-            {
-              "label": "Mağaza puanı",
-              "value": "4.2 (1452 değerlendirme)"
-            }
-          ]
-        }
-      ],
-      "tags": [
-        "serinletme",
-        "yaz",
-        "klima",
-        "vantilatör",
-        "moen"
-      ],
-      "userRating": 4.2,
-      "reviewCount": 1452,
-      "offers": [
-        {
-          "marketplace": "trendyol",
-          "seller": "Trendyol",
-          "price": 990.0,
-          "storeUrl": "https://www.trendyol.com/moen/sarjli-turbo-masa-fani-duvara-monte-edilebilir-yuksek-ufleme-gucu-5-kademe-ayarlanabilir-hiz-p-927136439",
-          "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
-          "stock": "outOfStock",
-          "sellerRating": 4.2,
           "updatedAt": "2026-08-16T00:00:00Z",
           "shipping": 0
         }
