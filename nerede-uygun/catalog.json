@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T05:08:24Z",
+  "updatedAt": "2026-12-23T06:00:31Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -264,6 +264,66 @@
     }
   ],
   "products": [
+    {
+      "id": "p_ty_1230272641",
+      "slug": "philips-oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-s-2",
+      "brand": "Philips",
+      "name": "OneBlade QP2724/10 Yüz Hibrit Tıraş Makinesi,Sakal Şekillendirici, Islak&Kuru,3 Sakal Tarağı",
+      "category": "teknoloji",
+      "glyph": "🎧",
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/600/600/ty2003/prod/QC_PREP/20261102/18/d58e4e31-a20e-3cf1-978f-3e8c8b340d23/1_org_zoom.jpg"
+      ],
+      "score": 90,
+      "verdict": "buy",
+      "shortDescription": "",
+      "editorialSummary": "",
+      "positives": [],
+      "negatives": [],
+      "quickFacts": [
+        {
+          "icon": "⭐",
+          "label": "Mağaza puanı",
+          "value": "1.0 (1)"
+        }
+      ],
+      "attributeGroups": [
+        {
+          "title": "Ürün Bilgisi",
+          "icon": "🎧",
+          "initiallyExpanded": true,
+          "attributes": [
+            {
+              "label": "Marka",
+              "value": "Philips"
+            },
+            {
+              "label": "Mağaza puanı",
+              "value": "1.0 (1 değerlendirme)"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "philips"
+      ],
+      "offers": [
+        {
+          "marketplace": "trendyol",
+          "seller": "Trendyol",
+          "price": 1242.0,
+          "storeUrl": "https://www.trendyol.com/philips/oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-sekillendirici-islak-kuru-3-sakal-taragi-p-1230272641",
+          "stock": "inStock",
+          "updatedAt": "2026-12-23T05:59:42Z",
+          "shipping": 0,
+          "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y"
+        }
+      ],
+      "createdAt": "2026-12-23T05:59:42Z",
+      "updatedAt": "2026-12-23T05:59:42Z",
+      "userRating": 1.0,
+      "reviewCount": 1
+    },
     {
       "id": "p_ty_1275836078",
       "slug": "espressolab-tutacakli-beyaz-termos-500-ml-paslanmaz-celik-no",
