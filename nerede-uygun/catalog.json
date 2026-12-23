@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:00:31Z",
+  "updatedAt": "2026-12-23T06:15:57Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -4827,66 +4827,6 @@
       "updatedAt": "2026-10-13T19:15:24Z",
       "userRating": 4.6,
       "reviewCount": 3584
-    },
-    {
-      "id": "p_ty_730130225",
-      "slug": "philips-oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-s",
-      "brand": "Philips",
-      "name": "OneBlade QP2724/10 Yüz Hibrit Tıraş Makinesi,Sakal Şekillendirici, Islak&Kuru,3 Sakal Tarağı",
-      "category": "teknoloji",
-      "glyph": "🎧",
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/600/600/ty1000385/product/media/images/prod/PIM/20260407/07/4e8e3a02-24b7-43e7-834f-14451b89310c/1_org_zoom.jpg"
-      ],
-      "score": 97,
-      "verdict": "buy",
-      "shortDescription": "",
-      "editorialSummary": "",
-      "positives": [],
-      "negatives": [],
-      "quickFacts": [
-        {
-          "icon": "⭐",
-          "label": "Mağaza puanı",
-          "value": "4.5 (3418)"
-        }
-      ],
-      "attributeGroups": [
-        {
-          "title": "Ürün Bilgisi",
-          "icon": "🎧",
-          "initiallyExpanded": true,
-          "attributes": [
-            {
-              "label": "Marka",
-              "value": "Philips"
-            },
-            {
-              "label": "Mağaza puanı",
-              "value": "4.5 (3418 değerlendirme)"
-            }
-          ]
-        }
-      ],
-      "tags": [
-        "philips"
-      ],
-      "offers": [
-        {
-          "marketplace": "trendyol",
-          "seller": "Trendyol",
-          "price": 1249.0,
-          "storeUrl": "https://www.trendyol.com/philips/oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-sekillendirici-islak-kuru-3-sakal-taragi-p-730130225",
-          "stock": "inStock",
-          "updatedAt": "2026-10-13T19:15:24Z",
-          "shipping": 0,
-          "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y"
-        }
-      ],
-      "createdAt": "2026-10-13T19:15:24Z",
-      "updatedAt": "2026-10-13T19:15:24Z",
-      "userRating": 4.5,
-      "reviewCount": 3418
     },
     {
       "id": "p_ty_35509789",
