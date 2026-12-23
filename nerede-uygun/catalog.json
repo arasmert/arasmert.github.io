@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:15:57Z",
+  "updatedAt": "2026-12-23T15:38:28Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -311,7 +311,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1242.0,
+          "price": 1305.38,
           "storeUrl": "https://www.trendyol.com/philips/oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-sekillendirici-islak-kuru-3-sakal-taragi-p-1230272641",
           "stock": "inStock",
           "updatedAt": "2026-12-23T05:59:42Z",
@@ -479,7 +479,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 35222.0,
+          "price": 37999.0,
           "storeUrl": "https://www.trendyol.com/roborock/qrevo-pro-akilli-robot-supurge-p-885705284",
           "stock": "inStock",
           "updatedAt": "2026-10-28T12:04:59Z",
@@ -1379,7 +1379,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 21929.0,
+          "price": 19748.0,
           "storeUrl": "https://www.trendyol.com/xiaomi/robot-vacuum-h40-akilli-robot-supurge-mop-10000pa-xiaomi-turkiye-garantili-p-969731936",
           "stock": "inStock",
           "updatedAt": "2026-10-13T21:35:00Z",
@@ -1439,7 +1439,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 15500.0,
+          "price": 15450.0,
           "storeUrl": "https://www.trendyol.com/roborock/s9-akilli-robot-supurge-beyaz-p-1147165093",
           "stock": "inStock",
           "updatedAt": "2026-10-13T21:35:00Z",
@@ -1559,7 +1559,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 10025.0,
+          "price": 9799.0,
           "storeUrl": "https://www.trendyol.com/dreame/l10s-pro-gen-2-robot-supurge-beyaz-7-000pa-emis-gucu-p-862457991",
           "stock": "inStock",
           "updatedAt": "2026-10-13T21:35:00Z",
@@ -2039,7 +2039,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 598.5,
+          "price": 599.0,
           "storeUrl": "https://www.trendyol.com/elidor/sac-bakim-sampuani-guclu-ve-parlak-650-ml-x3-p-35297773",
           "stock": "inStock",
           "updatedAt": "2026-10-13T21:10:44Z",
@@ -2159,7 +2159,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 900.0,
+          "price": 1199.0,
           "storeUrl": "https://www.trendyol.com/karaca/skyfall-celik-sizdirmaz-termos-350-ml-siyah-p-772111095",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:42:22Z",
@@ -2219,7 +2219,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1949.0,
+          "price": 1950.0,
           "storeUrl": "https://www.trendyol.com/stanley/aerolight-seyahat-kupasi-0-47-l-pembe-kuvars-p-780345921",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:42:22Z",
@@ -2399,7 +2399,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 2750.0,
+          "price": 2740.0,
           "storeUrl": "https://www.trendyol.com/stanley/klasik-vakumlu-paslanmaz-celik-1-9l-unisex-yesil-termos-p-968131",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:42:22Z",
@@ -2519,7 +2519,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 128.0,
+          "price": 124.0,
           "storeUrl": "https://www.trendyol.com/fatih/fatih-4-renk-oyun-hamuru-400-gr-p-904133582",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:23:57Z",
@@ -2699,7 +2699,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 279.9,
+          "price": 499.0,
           "storeUrl": "https://www.trendyol.com/childgen/dogal-oyun-hamuru-eco-cup-6x125gr-ana-ve-ara-renkler-p-471003389",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:23:57Z",
@@ -2759,7 +2759,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 104.32,
+          "price": 115.97,
           "storeUrl": "https://www.trendyol.com/hasbro/4-renk-448gr-oyun-hamuru-1-adet-p-977371",
           "stock": "inStock",
           "updatedAt": "2026-10-13T20:23:57Z",
@@ -3617,7 +3617,7 @@
           "seller": "Trendyol",
           "price": 799.0,
           "storeUrl": "https://www.trendyol.com/macharel-jeans/lacivert-devrik-yaka-fermuarli-triko-hirka-p-854706330",
-          "stock": "outOfStock",
+          "stock": "inStock",
           "updatedAt": "2026-10-13T19:15:24Z",
           "shipping": 0,
           "affiliateUrl": "https://ty.gl/44mnuv6h041mm"
@@ -3855,7 +3855,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 754.9,
+          "price": 779.0,
           "storeUrl": "https://www.trendyol.com/bioderma/atoderm-cream-ultra-kuru-ciltler-bebek-cocuk-yetiskin-nemlendirici-yuz-vucut-bakim-kremi-200-ml-p-1068906",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:15:24Z",
@@ -4095,7 +4095,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 490.72,
+          "price": 488.72,
           "storeUrl": "https://www.trendyol.com/l-oreal-paris/telescopic-maskara-siyah-p-9482017",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:15:24Z",
@@ -4755,7 +4755,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1149.99,
+          "price": 1274.0,
           "storeUrl": "https://www.trendyol.com/apple/earpods-usb-c-yeni-nesil-p-894794756",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:15:24Z",
@@ -4875,7 +4875,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 2649.0,
+          "price": 2629.0,
           "storeUrl": "https://www.trendyol.com/fantom/pratic-s-p1200-toz-torbasiz-dikey-supurge-antrasit-p-35509789",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:15:24Z",
@@ -6153,7 +6153,7 @@
         {
           "icon": "💸",
           "label": "ml başı",
-          "value": "1,76 TL"
+          "value": "2,20 TL"
         }
       ],
       "attributeGroups": [
@@ -6200,7 +6200,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 880.0,
+          "price": 1100.0,
           "storeUrl": "https://www.trendyol.com/bioderma/sensibio-h2o-hassas-ve-normal-ciltler-icin-micellar-arindirici-makyaj-temizleme-suyu-500-ml-p-1068907",
           "affiliateUrl": "https://ty.gl/uzjri97nxm9vl",
           "stock": "inStock",
@@ -6413,7 +6413,7 @@
         {
           "icon": "💸",
           "label": "ml başı",
-          "value": "14,60 TL"
+          "value": "15,40 TL"
         }
       ],
       "attributeGroups": [
@@ -6460,7 +6460,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 730.0,
+          "price": 770.0,
           "storeUrl": "https://www.trendyol.com/beauty-of-joseon/relief-sun-rice-probiotics-spf-50-pa-aydinlatici-kimyasal-filtreli-uv-koruyucu-gunes-kremi-50ml-p-267748711",
           "affiliateUrl": "https://ty.gl/uzjri97nxm9vl",
           "stock": "inStock",
@@ -6587,7 +6587,7 @@
         {
           "icon": "💸",
           "label": "ml başı",
-          "value": "15,98 TL"
+          "value": "17,00 TL"
         }
       ],
       "attributeGroups": [
@@ -6634,7 +6634,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 799.0,
+          "price": 850.0,
           "storeUrl": "https://www.trendyol.com/round-lab/birch-juice-moisturizing-sunscreen-nemlendirici-aydinlatici-gunes-kremi-50-ml-p-159186217",
           "affiliateUrl": "https://ty.gl/uzjri97nxm9vl",
           "stock": "inStock",
@@ -6674,7 +6674,7 @@
         {
           "icon": "💸",
           "label": "ml başı",
-          "value": "4,27 TL"
+          "value": "3,69 TL"
         }
       ],
       "attributeGroups": [
@@ -6721,7 +6721,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1067.11,
+          "price": 923.42,
           "storeUrl": "https://www.trendyol.com/anua/heartleaf-77-soothing-toner-nemlendirici-yatistirici-tonik-250ml-p-767609956",
           "affiliateUrl": "https://ty.gl/uzjri97nxm9vl",
           "stock": "inStock",
@@ -6916,7 +6916,7 @@
         {
           "icon": "💸",
           "label": "g başı",
-          "value": "134,50 TL"
+          "value": "123,58 TL"
         }
       ],
       "attributeGroups": [
@@ -6963,7 +6963,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 2690.0,
+          "price": 2471.53,
           "storeUrl": "https://www.trendyol.com/laneige/lip-sleeping-mask-berry-20-g-dudak-icin-gece-maskesi-p-36496290",
           "affiliateUrl": "https://ty.gl/uzjri97nxm9vl",
           "stock": "inStock",
@@ -7292,7 +7292,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 458.0,
+          "price": 455.7,
           "storeUrl": "https://www.trendyol.com/maybelline-new-york/lash-sensational-yelpaze-etkili-intense-black-maskara-ekstra-siyah-p-1263063",
           "affiliateUrl": "https://ty.gl/sj87mk9xc1900",
           "stock": "inStock",
@@ -7332,7 +7332,7 @@
         {
           "icon": "💸",
           "label": "Fark",
-          "value": "1.705,33 TL uygun"
+          "value": "1.805,33 TL uygun"
         }
       ],
       "attributeGroups": [
@@ -7358,7 +7358,7 @@
             },
             {
               "label": "Trendyol",
-              "value": "38.899,00 TL"
+              "value": "38.799,00 TL"
             },
             {
               "label": "Mağaza puanı",
@@ -7389,7 +7389,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 38899.0,
+          "price": 38799.0,
           "storeUrl": "https://www.trendyol.com/lenovo/ideapad-slim3-intel-core-i5-13420h-16gb-512gb-ssd-15-3-wuxga-freedos-dizustu-bilgisayar-83k1003mtr-p-898876056",
           "stock": "inStock",
           "sellerRating": 4.5,
@@ -7618,12 +7618,12 @@
         {
           "icon": "🏷️",
           "label": "Hepsiburada'da",
-          "value": "592,20 TL"
+          "value": "606,00 TL"
         },
         {
           "icon": "💸",
           "label": "Fark",
-          "value": "7,20 TL uygun"
+          "value": "21,00 TL uygun"
         }
       ],
       "attributeGroups": [
@@ -7644,7 +7644,7 @@
             },
             {
               "label": "Hepsiburada",
-              "value": "592,20 TL",
+              "value": "606,00 TL",
               "sentiment": "good"
             },
             {
@@ -7670,7 +7670,7 @@
         {
           "marketplace": "hepsiburada",
           "seller": "Hepsiburada",
-          "price": 592.2,
+          "price": 606.0,
           "storeUrl": "https://www.hepsiburada.com/logitech-m171-kablosuz-usb-siyah-mouse-p-HBV000000ZJMU",
           "stock": "inStock",
           "sellerRating": 4.7,
@@ -7933,7 +7933,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 8100.0,
+          "price": 8090.0,
           "storeUrl": "https://www.trendyol.com/kumtel/kmpac-7-juniper-portatif-tasinabilir-klima-p-932665737",
           "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
           "stock": "inStock",
@@ -8733,7 +8733,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 71.05,
+          "price": 71.0,
           "storeUrl": "https://www.trendyol.com/fatih/mercanlikursun-kalem-12-li-paket-p-48361052",
           "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
           "stock": "inStock",
@@ -8974,7 +8974,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 269.9,
+          "price": 199.0,
           "storeUrl": "https://www.trendyol.com/copierbond/fotokopi-kagidi-a4-80gr-500-adet-p-120453524",
           "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
           "stock": "inStock",
@@ -9094,7 +9094,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 28195.0,
+          "price": 28135.0,
           "storeUrl": "https://www.trendyol.com/apple/11-ipad-wi-fi-128gb-gumus-p-904298041",
           "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
           "stock": "inStock",
@@ -9394,7 +9394,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 6949.99,
+          "price": 6949.0,
           "storeUrl": "https://www.trendyol.com/shark/neverchange5-compact-pro-hava-temizleyici-p-953699296",
           "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
           "stock": "inStock",
@@ -9513,7 +9513,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 6079.0,
+          "price": 5950.0,
           "storeUrl": "https://www.trendyol.com/philips/600-serisi-hava-temizleyici-44-m2-ye-kadar-etkili-170-m3-sa-temiz-hava-hizi-ac0651-10-p-809683127",
           "affiliateUrl": "https://ty.gl/5zi3h5u8h2s0y",
           "stock": "inStock",
@@ -10470,7 +10470,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1425.0,
+          "price": 1439.4,
           "storeUrl": "https://www.trendyol.com/go-toys/go-magnetic-series-72-parca-manyetik-yapi-bloklari-original-miknatisli-manyetik-bloklar-p-959516754",
           "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
           "stock": "inStock",
@@ -10590,7 +10590,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 1364.0,
+          "price": 1289.0,
           "storeUrl": "https://www.trendyol.com/lego/duplo-classic-yapim-parcasi-kutusu-10913-1-2-yaratici-oyuncak-yapim-seti-65p-p-34617433",
           "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
           "stock": "inStock",
@@ -10649,7 +10649,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 848.0,
+          "price": 927.0,
           "storeUrl": "https://www.trendyol.com/lego/duplo-ilk-sayi-treni-saymayi-ogren-10954-1-2-egitici-oyuncak-yapim-seti-23p-p-121313958",
           "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
           "stock": "inStock",
@@ -10893,7 +10893,7 @@
         {
           "marketplace": "hepsiburada",
           "seller": "Hepsiburada",
-          "price": 860.0,
+          "price": 810.2,
           "storeUrl": "https://www.hepsiburada.com/anthelios-uvmune-400-spf-50-gunes-kremi-50-ml-tum-cilt-tipleri-icin-pm-HB00000IWKZ8",
           "stock": "inStock",
           "sellerRating": 4.3,
@@ -10966,7 +10966,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 2489.0,
+          "price": 2212.0,
           "storeUrl": "https://www.trendyol.com/xiaomi/redmi-watch-5-active-gumus-akilli-saat-kalp-atisi-uyku-ve-basinc-takibi-xiaomi-tr-garantili-p-857580490",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:10:01Z",
@@ -11169,7 +11169,7 @@
         {
           "marketplace": "hepsiburada",
           "seller": "Hepsiburada",
-          "price": 13683.1,
+          "price": 13448.67,
           "storeUrl": "https://www.hepsiburada.com/apple-airpods-pro-3-kulakici-tws-bluetooth-kulaklik-aktif-gurultu-onleme-suya-dayanikli-pm-HBC00009Z66PA",
           "stock": "inStock",
           "sellerRating": 4.7,
@@ -11178,7 +11178,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 14249.0,
+          "price": 14015.0,
           "storeUrl": "https://www.trendyol.com/apple/airpods-pro-3-p-987974460",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:10:01Z",
@@ -11243,7 +11243,7 @@
         {
           "marketplace": "hepsiburada",
           "seller": "Hepsiburada",
-          "price": 26397.75,
+          "price": 26222.98,
           "storeUrl": "https://www.hepsiburada.com/5500-serisi-lattego-tam-otomatik-espresso-makinesi-20-sicak-ve-soguk-icecek-renkli-dokunmatik-ekran-ep5543-80-pm-HBC0000670A4Z",
           "stock": "inStock",
           "sellerRating": 4.4,
@@ -11252,7 +11252,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 25015.0,
+          "price": 24721.0,
           "storeUrl": "https://www.trendyol.com/philips/5500-serisi-lattego-tam-otomatik-espresso-makinesi-20-sicak-ve-soguk-icecek-ep5543-80-p-825162534",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:10:01Z",
@@ -11390,7 +11390,7 @@
         {
           "marketplace": "trendyol",
           "seller": "Trendyol",
-          "price": 27749.0,
+          "price": 27999.0,
           "storeUrl": "https://www.trendyol.com/dyson/v12-detect-slim-absolute-kablosuz-supurge-sari-nikel-p-1172650726",
           "stock": "inStock",
           "updatedAt": "2026-10-13T19:10:01Z",
