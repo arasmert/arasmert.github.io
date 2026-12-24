@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:30:57Z",
+  "updatedAt": "2026-12-24T21:46:20Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -156,7 +156,6 @@
         "p_ty_41193503",
         "p_ty_48361052",
         "p_ty_39137382",
-        "p_ty_46145131",
         "p_ty_3968329",
         "p_ty_120453524",
         "p_ty_929697232",
@@ -8847,67 +8846,6 @@
           "stock": "inStock",
           "sellerRating": 4.6,
           "updatedAt": "2026-08-16T00:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "p_ty_46145131",
-      "slug": "stabilo-boss-original-pastel-10-renk-fosforlu",
-      "brand": "Stabilo",
-      "name": "Boss Original Pastel 10 Renk Fosforlu",
-      "category": "ev-yasam",
-      "glyph": "🖍️",
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/600/600/ty1839/prod/QC_ENRICHMENT/20260318/18/5f29ae0b-1acf-3d51-8c98-47099dc48769/1_org_zoom.jpg"
-      ],
-      "score": 99,
-      "verdict": "buy",
-      "shortDescription": "",
-      "editorialSummary": "",
-      "positives": [],
-      "negatives": [],
-      "quickFacts": [
-        {
-          "icon": "⭐",
-          "label": "Mağaza puanı",
-          "value": "4.7 (8878)"
-        }
-      ],
-      "attributeGroups": [
-        {
-          "title": "Ürün Bilgisi",
-          "icon": "🖍️",
-          "initiallyExpanded": true,
-          "attributes": [
-            {
-              "label": "Marka",
-              "value": "Stabilo"
-            },
-            {
-              "label": "Mağaza puanı",
-              "value": "4.7 (8878 değerlendirme)"
-            }
-          ]
-        }
-      ],
-      "tags": [
-        "okula dönüş",
-        "kırtasiye",
-        "stabilo"
-      ],
-      "userRating": 4.7,
-      "reviewCount": 8878,
-      "offers": [
-        {
-          "marketplace": "trendyol",
-          "seller": "Trendyol",
-          "price": 867.8,
-          "storeUrl": "https://www.trendyol.com/stabilo/boss-original-pastel-10-renk-fosforlu-kalem-seti-p-46145131",
-          "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6",
-          "stock": "inStock",
-          "sellerRating": 4.7,
-          "updatedAt": "2026-08-16T00:00:00Z",
-          "shipping": 0
         }
       ]
     },
