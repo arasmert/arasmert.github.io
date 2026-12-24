@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T05:08:30Z",
+  "updatedAt": "2026-12-24T21:30:57Z",
   "categories": [
     {
       "id": "kadin-giyim",
@@ -264,6 +264,54 @@
     }
   ],
   "products": [
+    {
+      "id": "p_ty_1246842058",
+      "slug": "stabilo-boss-pastel-fosforlu-kalem-10-renk",
+      "brand": "Stabilo",
+      "name": "Boss Pastel Fosforlu Kalem 10 Renk",
+      "category": "anne-bebek",
+      "glyph": "🧸",
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/600/600/ty2027/prod/QC_PREP/20261119/13/cebeb448-296d-3ebf-9d26-3d0bacc4ec51/1_org_zoom.jpg"
+      ],
+      "score": 90,
+      "verdict": "buy",
+      "shortDescription": "",
+      "editorialSummary": "",
+      "positives": [],
+      "negatives": [],
+      "quickFacts": [],
+      "attributeGroups": [
+        {
+          "title": "Ürün Bilgisi",
+          "icon": "🧸",
+          "initiallyExpanded": true,
+          "attributes": [
+            {
+              "label": "Marka",
+              "value": "Stabilo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "stabilo"
+      ],
+      "offers": [
+        {
+          "marketplace": "trendyol",
+          "seller": "Trendyol",
+          "price": 836.61,
+          "storeUrl": "https://www.trendyol.com/pd/stabilo/boss-pastel-fosforlu-kalem-10-renk-p-1246842058",
+          "stock": "inStock",
+          "updatedAt": "2026-12-24T21:30:08Z",
+          "shipping": 0,
+          "affiliateUrl": "https://ty.gl/8g45vfdfjjoj6"
+        }
+      ],
+      "createdAt": "2026-12-24T21:30:08Z",
+      "updatedAt": "2026-12-24T21:30:08Z"
+    },
     {
       "id": "p_ty_1230272641",
       "slug": "philips-oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-s-2",
